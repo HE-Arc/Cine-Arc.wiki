@@ -3,7 +3,7 @@
 #### **1. Introduction**
 
 Ciné-Arc est une plateforme web de réservation de séances de cinéma. Elle permet aux utilisateurs de consulter les films à l’affiche et de réserver 
-facilement leurs places pour des séances spécifiques. 
+facilement leurs places pour des séances spécifiques. Ciné-Arc contient 3 salles, chacune proposant plusieurs séances par jour avec des capacités différentes. Les utilisateurs peuvent sélectionner une salle, choisir une séance en fonction de l’horaire et du nombre de places disponibles, puis finaliser leur réservation via un système de paiement sécurisé.
 
 **L’objectif principal** est de simplifier l’accès aux séances de cinéma tout en offrant une expérience utilisateur fluide, intuitive et agréable.
 
@@ -27,9 +27,11 @@ facilement leurs places pour des séances spécifiques.
 
 ##### **2.3. Réservation des séances**
 
-- Gestion d’un panier permettant :
+- Gestion d’un panier permet :
   - La modification ou l’annulation des réservations avant paiement.
-  - La simulation du montant total (prix par place, réductions éventuelles).
+  - La simulation du montant total (pour des raisons de simplicité, nous fixons le prix du billet à CHF 16, c'est-à-dire que notre application ne propose 
+    pas de tarifs réduits pour les AVS/AI, étudiants, etc.).
+  - Le choix du nombre de places par séance.
 
 ##### **2.4. Système de paiement**
 
