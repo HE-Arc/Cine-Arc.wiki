@@ -15,7 +15,7 @@
 
 ## Conception
 
-* [Maquettes](Maquettes)
+* [Maquette](https://github.com/user-attachments/assets/7f93a9a1-c14d-4561-a26f-fc2d8b53f97a)
 * [Schéma relationnel](Schéma-db)
 
 ## Présentation
